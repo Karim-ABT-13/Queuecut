@@ -1,0 +1,19 @@
+{
+  "name": "QueueCut",
+  "short_name": "QueueCut",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f4f5",
+  "theme_color": "#111111",
+  "description": "QueueCut — barber queue management SaaS",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23111111' width='100' height='100' rx='20'/><text y='68' x='50' text-anchor='middle' font-size='50'>✂</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
